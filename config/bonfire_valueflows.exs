@@ -7,3 +7,5 @@ config :bonfire_valueflows,
 config :bonfire_valueflows, ValueFlows.EconomicEvent, default_boundary_preset: "private"
 config :bonfire_valueflows, ValueFlows.Planning.Commitment, default_boundary_preset: "private"
 config :bonfire_valueflows, ValueFlows.Agreement, default_boundary_preset: "private"
+config :bonfire_valueflows, ValueFlows.ProposalList, default_boundary_preset: "private"
+config :bonfire_valueflows, ValueFlows.AgreementBundle, default_boundary_preset: "private"
